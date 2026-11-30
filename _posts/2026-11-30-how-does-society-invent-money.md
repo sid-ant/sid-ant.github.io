@@ -1,6 +1,6 @@
 ---
 layout: post
-title:  "How does a society invent money? [WIP]"
+title:  "How does a society invent money? [wip]"
 date:   2026-11-30 22:43:18 +0100
 categories: sociology
 ---
