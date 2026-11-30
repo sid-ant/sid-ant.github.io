@@ -1,8 +1,8 @@
 ---
-layout: post
-title:  "Making Sense of Samsung Lineup"
-date:   2022-05-01 14:30:18 +0530
-categories: tech
+# layout: post
+# title:  "Making Sense of Samsung Lineup"
+# date:   2022-05-01 14:30:18 +0530
+# categories: tech
 ---
 
 Samsung manufactures and sells a lot of smartphones. However, it's really hard to understand if a smartphone is good enough or current just by knowing it's name. 

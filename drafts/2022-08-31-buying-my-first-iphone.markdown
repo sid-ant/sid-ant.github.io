@@ -1,8 +1,8 @@
 ---
-layout: post
-title:  "Buying my first iPhone"
-date:   2022-08-31 19:00:18 +0530
-categories: tech
+# layout: post
+# title:  "Buying my first iPhone"
+# date:   2022-08-31 19:00:18 +0530
+# categories: tech
 ---
 
 About 12 weeks back, I bought my first iPhone; The iPhone 12. 

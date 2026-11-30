@@ -1,8 +1,8 @@
 ---
-layout: post
-title:  "My top 10 favorite movies"
-date:   2023-03-19 15:10:18 +0100
-categories: journal
+# layout: post
+# title:  "My top 10 favorite movies"
+# date:   2023-03-19 15:10:18 +0100
+# categories: journal
 ---
 
 I've realised that after watching a great movie, one can go a long time without discussing it. Things which are not repeated are forgotten. Which is why I wanted to reflect and come up with a list of top 10 of my favorites movies as of March 2023. 
