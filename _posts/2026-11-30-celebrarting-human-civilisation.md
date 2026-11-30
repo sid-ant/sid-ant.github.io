@@ -1,7 +1,7 @@
 ---
 layout: post
 title:  "Celebrating Human Civilisation"
-date:   2026-06-07 21:56:18 +0200
+date:   2026-11-30 23:44:18 +0100
 categories: journal
 ---
 

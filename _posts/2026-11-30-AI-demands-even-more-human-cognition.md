@@ -1,6 +1,6 @@
 ---
 layout: post
-title:  "AI demands even more human cognition [wip]"
+title:  "AI demands even more human cognition"
 date:   2026-11-30 23:31:18 +0100
 categories: journal
 ---

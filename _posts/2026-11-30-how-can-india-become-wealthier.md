@@ -1,6 +1,6 @@
 ---
 layout: post
-title:  "How can India become wealthy? [wip]"
+title:  "How can India become wealthy?"
 date:   2026-11-30 23:23:18 +0100
 categories: sociology
 ---
